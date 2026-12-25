@@ -1,0 +1,7 @@
+# This repository is public, which GitHub Pages asks for on the free plan, so only the website goes into it.
+# Everything else in this folder stays on this computer unless a line here lets it in.
+/*
+!/.gitignore
+!/.github/
+!/site/
+.DS_Store
