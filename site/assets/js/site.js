@@ -9,10 +9,10 @@ const SITE = "https://www.pictureplayoff.com/";
 // The installers' names end like this (installers/build.py), whatever version they carry.
 const SUFFIX = { windows: "-Windows-Setup.exe", mac: "-macOS.pkg" };
 const NAMES = { windows: "Windows", mac: "Mac" };
-// Set to true once REPO names the real repository and its first release is out. Until then the site is a preview
-// that's safe to send around: a bar says so, the download buttons explain instead of downloading, links into
-// GitHub say they aren't ready yet, and nothing asks GitHub for the latest release.
-const RELEASED = false;
+// True since REPO is public and its first release is out. False makes the site a preview that's safe to send around: a
+// bar says so, the download buttons explain instead of downloading, links into GitHub say they aren't ready yet, and
+// nothing asks GitHub for the latest release.
+const RELEASED = true;
 // A copy served from this computer never downloads either.
 const LOCAL = ["localhost", "127.0.0.1", "[::1]", ""].includes(location.hostname);
 const PREVIEW = !RELEASED || LOCAL;

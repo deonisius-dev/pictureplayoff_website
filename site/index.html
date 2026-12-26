@@ -595,9 +595,9 @@
             </div>
           </details>
           <details>
-            <summary>Why does my computer warn me about the installer?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
+            <summary>Why does Windows warn me about the installer?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
             <div class="faq__answer">
-              <p>The installers aren't signed with a paid developer certificate yet, so Windows and macOS ask once whether you trust them. <a href="download/index.html">The download page</a> shows what to click.</p>
+              <p>The Windows installer isn't signed with a paid developer certificate yet, so Windows asks once whether you trust it. <a href="download/index.html">The download page</a> shows what to click. The Mac installer is signed, and Apple has checked it, so it opens without a warning.</p>
               <p>Each release on GitHub lists the files' SHA-256 checksums, so you can check that a download is complete and unchanged.</p>
             </div>
           </details>
@@ -610,7 +610,7 @@
           <details>
             <summary>How do I update it?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
             <div class="faq__answer">
-              <p>When a new version is out, the game's home page says so on the computer running it. Close PicturePlayoff and run the new installer: your games, people and settings stay.</p>
+              <p>When a new version is out, the game's home page says so on the computer running it. Run the new installer: it closes PicturePlayoff first (on a Mac, it asks to), and your games, people and settings stay.</p>
             </div>
           </details>
           <details>
@@ -636,7 +636,7 @@
         <ul class="platforms">
           <li class="platform" data-platform="windows">
             <div class="platform__top"><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#monitor"/></svg><h3>Windows</h3><span class="tag platform__yours">Your computer</span></div>
-            <p>Windows 10 or 11. Installs just for you, no administrator needed.</p>
+            <p>Windows 10 or 11. Install it just for you, or for everyone who uses the PC.</p>
             <a class="btn btn--primary btn--block" href="https://github.com/deonisius-dev/pictureplayoff/releases/latest/download/PicturePlayoff-Windows-Setup.exe" data-file="windows">
               <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#download"/></svg>Download for Windows</a>
             <p class="platform__meta" data-meta="windows">Installer (.exe)</p>
@@ -655,7 +655,7 @@
             <p class="platform__meta">Docker works too</p>
           </li>
         </ul>
-        <p class="download-foot small">Windows or macOS may ask once whether you trust the installer: <a href="download/index.html">here's what to click</a>. Older versions and checksums are on <a href="https://github.com/deonisius-dev/pictureplayoff/releases">GitHub</a>.</p>
+        <p class="download-foot small">Windows may ask once whether you trust the installer: <a href="download/index.html#windows">here's what to click</a>. Every version and its checksums are on <a href="https://github.com/deonisius-dev/pictureplayoff/releases">GitHub</a>.</p>
       </div>
     </section>
   </main>
@@ -744,11 +744,10 @@
         <li><b>Start PicturePlayoff</b> from the Start menu. Your browser opens the game: press <b>Set it up now</b>, or try a sample game first.</li>
       </ol>
       <ol class="install-steps" data-sheet-steps="mac" hidden>
-        <li><b>Open the file</b> when it has downloaded, and follow the installer.</li>
-        <li><b>If macOS blocks it</b>, click <b>Done</b>, open <b>System Settings → Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. Before macOS 15, click <b>OK</b> instead, then right-click the file, choose <b>Open</b>, and <b>Open</b> again.</li>
+        <li><b>Open the file</b> when it has downloaded, and follow the installer. It puts PicturePlayoff in your Applications folder.</li>
         <li><b>Open PicturePlayoff</b> from Applications. Your browser opens the game: press <b>Set it up now</b>, or try a sample game first.</li>
       </ol>
-      <p class="sheet__why">The warning comes up once, because the installer isn't signed with a paid developer certificate yet.</p>
+      <p class="sheet__why" data-sheet-steps="windows">The warning comes up once, because the installer isn't signed with a paid developer certificate yet.</p>
       <p class="preview-note" data-preview-note hidden>Preview copy of the site: nothing was downloaded. The buttons start the download once the GitHub repository and its first release exist.</p>
       <div class="sheet__actions">
         <a class="btn btn--primary" href="download/index.html" data-sheet-guide>See every step</a>

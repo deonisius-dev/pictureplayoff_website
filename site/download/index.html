@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Download PicturePlayoff for Windows, Mac or Linux</title>
-  <meta name="claude:search" content="PicturePlayoff's download page: the free installers for Windows and Mac, running it on Linux from the source code, and the clicks after downloading, including the security warnings. Night blue and gold with the logo's friendly character; a software download page.">
+  <meta name="claude:search" content="PicturePlayoff's download page: the free installers for Windows and Mac, running it on Linux from the source code, and the clicks after downloading, including the one security warning on Windows. Night blue and gold with the logo's friendly character; a software download page.">
   <meta name="description" content="Download PicturePlayoff, the free party game where your words become pictures. For Windows 10 and 11, macOS 11 or newer, and Linux from the source code.">
   <link rel="canonical" href="https://www.pictureplayoff.com/download/">
   <meta name="theme-color" content="#0B1A45">
@@ -76,7 +76,7 @@
         <section class="os-panel" id="windows" data-os-panel="windows" role="tabpanel" aria-labelledby="windows-title">
           <div class="os-panel__get">
             <h2 id="windows-title">Windows</h2>
-            <p>Windows 10 or 11 (64-bit). It installs just for you, with no administrator needed, and brings everything the game needs.</p>
+            <p>Windows 10 or 11 (64-bit). It brings everything the game needs.</p>
             <a class="btn btn--primary btn--big btn--block" href="https://github.com/deonisius-dev/pictureplayoff/releases/latest/download/PicturePlayoff-Windows-Setup.exe" data-file="windows">
               <svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#download"/></svg>Download for Windows</a>
             <p class="os-panel__meta" data-meta="windows">Installer (.exe)</p>
@@ -88,8 +88,9 @@
               <li><b>If Windows says “Windows protected your PC”</b>, click <b>More info</b>, then <b>Run anyway</b>.
                 <span class="warn-shot" aria-hidden="true"><b>Windows protected your PC</b>Microsoft Defender SmartScreen prevented an unrecognized app from starting.<br><span class="fake-btn fake-btn--hl">More info</span><span class="fake-btn">Run anyway</span></span>
               </li>
-              <li><b>Start PicturePlayoff</b> from the Start menu. A window opens that runs the game (closing it stops the game), and your browser opens PicturePlayoff.</li>
-              <li><b>When Windows asks about Python and networks</b>, tick <b>Private networks</b> and click <b>Allow</b>. Without it, phones can't join.</li>
+              <li><b>Choose who it's for:</b> just you, with no administrator needed, or everyone who uses the computer. You can pick the folder or drive, too.</li>
+              <li><b>Start PicturePlayoff</b> from the Start menu. A small window shows how players join (closing it stops the game), and your browser opens PicturePlayoff.</li>
+              <li><b>If Windows asks about PicturePlayoff and networks</b>, tick <b>Private networks</b> and click <b>Allow</b>. Without it, phones can't join.</li>
               <li><b>Press Set it up now</b> on the home page to connect the AI, in about 10 minutes, once. Or press <b>See how it's played first</b> to try a sample game.</li>
             </ol>
           </div>
@@ -107,13 +108,9 @@
           <div>
             <h3>Then</h3>
             <ol class="install-steps">
-              <li><b>Open the file you downloaded</b>, and follow the installer.</li>
-              <li><b>If macOS says it was “Not Opened”</b>, because Apple can't check it for malicious software, click <b>Done</b>. Open <b>System Settings → Privacy &amp; Security</b>, scroll down to the message about PicturePlayoff, click <b>Open Anyway</b> and confirm.
-                <span class="warn-shot" aria-hidden="true"><b>“PicturePlayoff-macOS.pkg” Not Opened</b>Apple could not verify it is free of malware.<br><span class="fake-btn fake-btn--hl">Done</span><span class="fake-btn">Move to Trash</span></span>
-                <span class="small"><b>Before macOS 15:</b> click <b>OK</b> instead, then right-click the file, choose <b>Open</b>, and <b>Open</b> again.</span>
-              </li>
-              <li><b>Open PicturePlayoff</b> from Applications. A Terminal window runs the game (closing it stops the game), and your browser opens PicturePlayoff.</li>
-              <li><b>When macOS asks whether Python may accept incoming network connections</b>, click <b>Allow</b>. Without it, phones can't join.</li>
+              <li><b>Open the file you downloaded</b>, and follow the installer. It puts PicturePlayoff in your Applications folder.</li>
+              <li><b>Open PicturePlayoff</b> from Applications. A small window shows how players join (closing it stops the game), and your browser opens PicturePlayoff.</li>
+              <li><b>If macOS asks about incoming network connections</b>, click <b>Allow</b>. Without it, phones can't join.</li>
               <li><b>Press Set it up now</b> on the home page to connect the AI, in about 10 minutes, once. Or press <b>See how it's played first</b> to try a sample game.</li>
             </ol>
           </div>
@@ -165,8 +162,8 @@
           <dl>
             <dt>Is it really free?</dt>
             <dd>Yes, completely. You only pay for the AI, directly to the service you pick: OpenAI, Google or xAI Grok. Or connect a local model on your own computer. <a href="https://github.com/deonisius-dev/pictureplayoff/blob/main/docs/API_KEYS.md">How to connect the AI</a></dd>
-            <dt>Why the warnings?</dt>
-            <dd>The installers aren't signed with a paid developer certificate yet, so Windows and macOS ask once whether you trust them.</dd>
+            <dt>Why does Windows warn me?</dt>
+            <dd>The Windows installer isn't signed with a paid developer certificate yet, so Windows asks once whether you trust it. The Mac one is signed, and Apple has checked it.</dd>
             <dt>Is my download unchanged?</dt>
             <dd>Every release lists its files' SHA-256 checksums. Compare one with <code>certutil -hashfile</code> on Windows or <code>shasum -a 256</code> on a Mac. <a href="https://github.com/deonisius-dev/pictureplayoff/releases">All releases</a></dd>
           </dl>
@@ -174,7 +171,7 @@
             <dt>Can I try it first?</dt>
             <dd>Yes. Once PicturePlayoff is installed, you can play a two-minute sample game right away, and connect an AI service later.</dd>
             <dt>Updating</dt>
-            <dd>When a new version is out, the home page says so on the computer running the game. Close PicturePlayoff and run the new installer: your games, people and settings stay.</dd>
+            <dd>When a new version is out, the home page says so on the computer running the game. Run the new installer: it closes PicturePlayoff first (on a Mac, it asks to), and your games, people and settings stay.</dd>
             <dt>Uninstalling</dt>
             <dd>On Windows, use Settings → Apps. On a Mac, drag PicturePlayoff from Applications to the Trash. Your games stay in their own folder until you delete it.</dd>
             <dt>Something went wrong?</dt>
